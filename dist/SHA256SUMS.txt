@@ -1,0 +1,1 @@
+80dc58f96680346c57e67af726e4df7c2fd220aefd128c9fec84695d765c06cb  MaiBot-command-help-v0.1.0.zip

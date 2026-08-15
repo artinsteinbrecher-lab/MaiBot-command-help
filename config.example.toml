@@ -1,0 +1,9 @@
+[plugin]
+enabled = true
+config_version = "0.1.0"
+
+[display]
+include_disabled = false
+page_characters = 3000
+hidden_plugin_ids = []
+hidden_command_names = []

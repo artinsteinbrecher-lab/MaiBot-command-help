@@ -1,0 +1,45 @@
+{
+  "manifest_version": 2,
+  "id": "github.artinsteinbrecher-lab.command-help",
+  "version": "0.1.0",
+  "plugin_type": "utility",
+  "name": "麦麦指令小抄",
+  "description": "自动汇总当前已加载插件的指令，并支持按插件或关键词查询。",
+  "author": {
+    "name": "artinsteinbrecher-lab",
+    "url": "https://github.com/artinsteinbrecher-lab"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/artinsteinbrecher-lab/MaiBot-command-help",
+    "homepage": "https://github.com/artinsteinbrecher-lab/MaiBot-command-help",
+    "documentation": "https://github.com/artinsteinbrecher-lab/MaiBot-command-help#readme",
+    "issues": "https://github.com/artinsteinbrecher-lab/MaiBot-command-help/issues"
+  },
+  "host_application": {
+    "min_version": "1.1.0",
+    "max_version": "1.99.99"
+  },
+  "sdk": {
+    "min_version": "2.7.0",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [],
+  "capabilities": [
+    "component.get_all_plugins",
+    "send.text"
+  ],
+  "display": {
+    "icon": {
+      "type": "lucide",
+      "value": "notebook-tabs"
+    }
+  },
+  "i18n": {
+    "default_locale": "zh-CN",
+    "locales_path": "i18n",
+    "supported_locales": [
+      "zh-CN"
+    ]
+  }
+}
